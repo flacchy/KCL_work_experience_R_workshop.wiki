@@ -156,7 +156,7 @@ ggplot(longData, aes(x = Var2, y = Var1)) +
 geom_raster(aes(fill=value))
 ```
 
-![](https://github.kcl.ac.uk/k1773872/I_Heart_Research_Academy/blob/main/Session_1/Task6.png)
+![](https://github.com/flacchy/KCL_work_experience_R_workshop/blob/main/Materials/Task6.png)
 
 
 
@@ -195,7 +195,7 @@ What is the month with the highest value?
 
 Copy the plot you have obtained here: 
 
-![](https://github.kcl.ac.uk/k1773872/I_Heart_Research_Academy/blob/main/Session_1/Task8.png)
+![](https://github.com/flacchy/KCL_work_experience_R_workshop/blob/main/Materials/Task8.png)
 
 
 
@@ -222,7 +222,7 @@ From your dataframe which letter has the highest average?
 
 
 Copy the plot below: 
-![](https://github.kcl.ac.uk/k1773872/I_Heart_Research_Academy/blob/main/Session_1/Task9.png)
+![](https://github.com/flacchy/KCL_work_experience_R_workshop/blob/main/Materials/Task9.png)
 
 
 
@@ -235,7 +235,7 @@ ggplot(stack(B.dataframe), aes(x = ind, y = values)) +
 
 ```
 
-![](https://github.kcl.ac.uk/k1773872/I_Heart_Research_Academy/blob/main/Session_1/Bonus_track.png)
+![](https://github.com/flacchy/KCL_work_experience_R_workshop/blob/main/Materials/Bonus_track.png)
 
 
 
