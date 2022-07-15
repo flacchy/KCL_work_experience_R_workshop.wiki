@@ -6,7 +6,7 @@ Webpage for the pubblication: https://www.pnas.org/doi/10.1073/pnas.1705899114#e
 
 The dataset will be provided with this document, so that you can run them yourself
 
-Metadata file is available here: TBA
+Metadata file is available [here](https://github.com/flacchy/KCL_work_experience_R_workshop/blob/main/Materials/BJC_otu_table_100samples.csv)
 
 Note: Make sure you create a folder in your Desktop and call it `KHP` inside copy the files provided. 
 
