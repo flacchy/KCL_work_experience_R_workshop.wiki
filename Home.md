@@ -1,4 +1,3 @@
-Welcome to the KCL_work_experience_R_workshop wiki!
 
 # Welcome to the KCL_R_workshop_school wiki!
 
