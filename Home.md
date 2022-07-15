@@ -44,7 +44,7 @@ Here you will find the material cover in the session.
 
 [Exercise during session](https://github.com/flacchy/KCL_work_experience_R_workshop/wiki/Part_2_Exercises_no_solution)
 
-[Exercise solutions]()
+[Exercise solutions](https://github.com/flacchy/KCL_work_experience_R_workshop/wiki/Part_3_Exercises_with_solutions)
 
 [Extra material]()
 
