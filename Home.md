@@ -40,7 +40,7 @@ The coding session will be delivered  in the computer room at Guy's New Hunts Ho
 Here you will find the material cover in the session. 
 
 
-[Session material]()
+[Session material](https://github.com/flacchy/KCL_work_experience_R_workshop/wiki/Part_1)
 
 [Exercise during session]()
 
