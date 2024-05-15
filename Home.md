@@ -19,21 +19,21 @@ Why R?
 
 **Details**
 
-Jia Dai, Flavia Flaviani and Alicia Hadingham are participanting in a work experience with KCL - WHC. 
+Jia Dai, Flavia Flaviani and Fewa Laleye are participanting in a work experience with KCL - WHC. 
 
 The workshop will be based on data analysis/bioinformatics for year 11-12 students coming to the department for work experience.
 
 **Date:**
 
-14th of July 2022 
+08th July 2024
 
 **Time:**
 
-Session 1: 10.00-12.00
+Session 1: TBD
 
-Session 2: 14.00-16.00
+Session 2: TBD
 
-The coding session will be delivered  in the computer room at Guy's New Hunts House G.10 (SCR) 
+The coding session will be delivered  in TBD
 
 ----------------------------------------
 Here you will find the material cover in the session. 
